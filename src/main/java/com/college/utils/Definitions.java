@@ -8,7 +8,7 @@ public class Definitions {
     public static final String TEAM_NAME = "segev_oriya";
 
     // הכניסו שמות של 2–4 חברים במירכאות, למשל "נועה לוי", "עומר כהן".
-    public static final List<String> TEAM_MEMBERS = List.of("שגב איובי", "אוריה דוד");
+    public static final List<String> TEAM_MEMBERS = List.of("שגב איובי", "אוריה דוד", "אגם אזרזר");
 
     public static void validateTeam() {
         if (TEAM_NAME == null || !TEAM_NAME.matches("[a-z][a-z0-9_]{0,62}")
